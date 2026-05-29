@@ -1,0 +1,14 @@
+D:\питоне\уже не питоне\fcklow\obj\Debug\fcklow.csproj.AssemblyReference.cache
+D:\питоне\уже не питоне\fcklow\obj\Debug\App.g.cs
+D:\питоне\уже не питоне\fcklow\obj\Debug\fcklow_MarkupCompile.cache
+D:\питоне\уже не питоне\fcklow\bin\Debug\fcklow.exe.config
+D:\питоне\уже не питоне\fcklow\bin\Debug\fcklow.exe
+D:\питоне\уже не питоне\fcklow\bin\Debug\fcklow.pdb
+D:\питоне\уже не питоне\fcklow\obj\Debug\MainWindow.baml
+D:\питоне\уже не питоне\fcklow\obj\Debug\MainWindow.g.cs
+D:\питоне\уже не питоне\fcklow\obj\Debug\fcklow.g.resources
+D:\питоне\уже не питоне\fcklow\obj\Debug\fcklow.Properties.Resources.resources
+D:\питоне\уже не питоне\fcklow\obj\Debug\fcklow.csproj.GenerateResource.cache
+D:\питоне\уже не питоне\fcklow\obj\Debug\fcklow.csproj.CoreCompileInputs.cache
+D:\питоне\уже не питоне\fcklow\obj\Debug\fcklow.exe
+D:\питоне\уже не питоне\fcklow\obj\Debug\fcklow.pdb
